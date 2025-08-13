@@ -1,0 +1,166 @@
+@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Quicksand:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Quicksand", sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+header {
+    padding: 16px 20px; /* espaço nas laterais */
+    background-color: black;
+}
+
+.container-cabeçalho {
+    width: 100%;
+    display: flex;
+    justify-content: space-between; /* logo esquerda, menu direita */
+    align-items: center;
+}
+
+header img {
+    width: 80px;
+}
+
+header nav ul {
+    display: flex;
+    justify-content: flex-end; /* puxa pro canto direito */
+    gap: 30px; /* espaçamento entre links */
+    list-style: none; /* remove bolinhas */
+    margin: 0;
+    padding: 0;
+}
+
+header nav li {
+    font-size: 20px;
+}
+
+header nav a {
+    text-decoration: none;
+    color: gold;
+    transition: color 0.2s;
+}
+
+header nav a:hover {
+    color: white;
+}
+
+.container-conteudo{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+
+main .container-conteudo img{
+    width: 450px;
+    margin: 40px;
+}
+
+body h3, h2 {
+    margin-bottom: 20px;
+    font-size: 40px;
+}
+
+.container-form {
+    background-color: rgb(10, 10, 10);
+    min-height: 100vh;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.container-form h3{
+    color: gold;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    max-width: 400px;
+}
+
+input, textarea {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+textarea {
+    resize: none;
+    height: 100px;
+}
+
+button {
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+
+.contato {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding: 40px;
+    background-color: #f9f9f9;
+    justify-content: center;
+    align-items: flex-start;
+    text-align: center;
+}
+
+.social-links ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.social-links img {
+    width: 40px;
+    height: 40px;
+    transition: transform 0.2s;
+}
+
+.social-links img:hover {
+    transform: scale(1.1);
+}
+
+.mapa-endereco {
+    max-width: 400px;
+}
+
+.mapa-endereco iframe {
+    width: 100%;
+    border-radius: 8px;
+}
+
+footer {
+    background-color: black;
+    color: azure;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    padding: 15px;
+}
